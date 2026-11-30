@@ -8369,104 +8369,105 @@
     },
     {
         "date": "2026-11-30",
-        "last_updated": "2026-11-30 11:11:16",
+        "last_updated": "2026-11-30 22:59:03",
         "open_coins_xrp": 99985531920.60732,
         "open_seq_xrpl": 108653084,
-        "total_coins_xrp": 99985531495.95131,
-        "burn_xrp": 424.656006,
+        "total_coins_xrp": 99985531119.49911,
+        "burn_xrp": 801.1082,
         "burn_alert": false,
-        "load_usd_m": 1243.69,
-        "transactions": 0.6406,
-        "projected_tx_m": 1.3742,
+        "load_usd_m": 1122.44,
+        "transactions": 2.551,
+        "projected_tx_m": 2.6636,
         "tx_categories": {
-            "settlement": 0.1926,
+            "settlement": 1.4166,
             "identity": 0.0,
-            "defi": 0.4062,
-            "acct_mgmt": 0.0418
+            "defi": 0.9253,
+            "acct_mgmt": 0.2091
         },
         "load_categories": {
-            "settlement": 373.91,
+            "settlement": 623.32,
             "identity": 0.0,
-            "defi": 788.64,
-            "acct_mgmt": 81.13
+            "defi": 407.12,
+            "acct_mgmt": 92.0
         },
         "tx_detail": {
-            "sample_txs": 2468,
+            "sample_txs": 21301,
             "sample_ledgers": 40,
             "sample_stride": 1,
             "type_counts": {
-                "OfferCreate": 1378,
-                "Payment": 733,
-                "OfferCancel": 184,
-                "AccountSet": 107,
-                "NFTokenCreateOffer": 17,
-                "NFTokenCancelOffer": 14,
-                "TicketCreate": 12,
-                "CheckCash": 5,
-                "TrustSet": 4,
-                "CheckCreate": 4,
-                "NFTokenMint": 3,
-                "AMMDeposit": 3,
-                "OracleSet": 2,
-                "NFTokenBurn": 1,
-                "NFTokenModify": 1
+                "Payment": 9482,
+                "OfferCreate": 7320,
+                "CheckCash": 2336,
+                "TrustSet": 1007,
+                "TicketCreate": 473,
+                "OfferCancel": 404,
+                "AccountSet": 175,
+                "NFTokenCreateOffer": 72,
+                "NFTokenCancelOffer": 11,
+                "CheckCreate": 11,
+                "NFTokenMint": 4,
+                "NFTokenAcceptOffer": 2,
+                "OracleSet": 1,
+                "AMMDeposit": 1,
+                "AMMWithdraw": 1,
+                "AccountDelete": 1
             },
             "acct_mgmt_types": {
-                "AccountSet": 107,
-                "NFTokenCreateOffer": 17,
-                "NFTokenCancelOffer": 14,
-                "TicketCreate": 12,
-                "TrustSet": 4,
-                "NFTokenMint": 3,
-                "OracleSet": 2,
-                "NFTokenBurn": 1,
-                "NFTokenModify": 1
+                "TrustSet": 1007,
+                "TicketCreate": 473,
+                "AccountSet": 175,
+                "NFTokenCreateOffer": 72,
+                "NFTokenCancelOffer": 11,
+                "NFTokenMint": 4,
+                "NFTokenAcceptOffer": 2,
+                "OracleSet": 1,
+                "AccountDelete": 1
             },
             "acct_mgmt_top_senders": [
                 {
+                    "account": "rwG5huGCbXUGsB3NXJQ4A8tdny4rax5iEa",
+                    "count": 806,
+                    "share": 0.4616
+                },
+                {
                     "account": "rdGzD9oHEUJkiWxiuVA4UnB9f4kF7giQn",
-                    "count": 41,
-                    "share": 0.2547
+                    "count": 60,
+                    "share": 0.0344
+                },
+                {
+                    "account": "rf7AdXD8VeegdTnG1kbyFdCdTKBzfJ8bca",
+                    "count": 52,
+                    "share": 0.0298
                 },
                 {
                     "account": "rtLMG8Qc4wDjqrdBz3vVhbXwu7PG4N3RQ",
                     "count": 40,
-                    "share": 0.2484
+                    "share": 0.0229
                 },
                 {
-                    "account": "r3nVVxJfkdvjiXP1tov5pZdht96JMwGApP",
-                    "count": 24,
-                    "share": 0.1491
-                },
-                {
-                    "account": "rMTaAGVd77vAbzDv8qhoMgnZR1T5R3w6Wq",
-                    "count": 18,
-                    "share": 0.1118
-                },
-                {
-                    "account": "rf7Db55CXcWgqmHnb1Pjx1WVGNCqMNsyZ",
-                    "count": 14,
-                    "share": 0.087
+                    "account": "rMevoSHUDCnpRRngMo5o3wtJ9WTc9nLdh2",
+                    "count": 30,
+                    "share": 0.0172
                 }
             ],
-            "acct_mgmt_unique_senders": 20,
-            "batch_wrappers": 98,
-            "batch_unwrapped_inner": 198,
+            "acct_mgmt_unique_senders": 552,
+            "batch_wrappers": 8156,
+            "batch_unwrapped_inner": 17875,
             "batch_no_inner": 0,
-            "batch_standalone_skip": 22,
-            "batch_inner_txs": 220,
-            "batch_inner_share": 0.0891
+            "batch_standalone_skip": 279,
+            "batch_inner_txs": 18154,
+            "batch_inner_share": 0.8523
         },
         "rwa_total_usd_m": null,
         "rwa_by_type": {},
         "rwa_by_issuer": {},
         "rwa_by_geography": {},
-        "rwa_distributed_m": 755.06,
-        "rwa_represented_m": 7940.0,
-        "rlusd_total_m": 2807.3023,
-        "rlusd_xrpl_m": 729.2726,
-        "rlusd_eth_m": 2078.0297,
-        "rlusd_minted_m": 0.0,
+        "rwa_distributed_m": 750.82,
+        "rwa_represented_m": 7980.0,
+        "rlusd_total_m": 2814.3711,
+        "rlusd_xrpl_m": 730.7344,
+        "rlusd_eth_m": 2083.6367,
+        "rlusd_minted_m": 7.0688,
         "amendments": [
             {
                 "name": "LendingProtocol",
@@ -8499,7 +8500,7 @@
         "is_fallback": false,
         "is_baseline_search": false,
         "is_partial": true,
-        "partial_as_of": "11:11",
+        "partial_as_of": "22:59",
         "backfilled": false
     }
 ]
