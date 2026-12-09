@@ -1,73 +1,5 @@
 [
     {
-        "date": "2026-09-11",
-        "last_updated": "2026-09-11 22:52:38",
-        "open_coins_xrp": 99985618240.29851,
-        "open_seq_xrpl": 106893298,
-        "total_coins_xrp": 99985617050.57603,
-        "burn_xrp": 1205.094055,
-        "burn_alert": true,
-        "load_usd_m": 2659.94,
-        "transactions": 1.6958,
-        "projected_tx_m": 1.6958,
-        "tx_categories": {
-            "settlement": 0.6272,
-            "identity": 0.0,
-            "defi": 0.9352,
-            "acct_mgmt": 0.1333
-        },
-        "load_categories": {
-            "settlement": 983.86,
-            "identity": 0.0,
-            "defi": 1467.01,
-            "acct_mgmt": 209.07
-        },
-        "rwa_total_usd_m": null,
-        "rwa_by_type": {},
-        "rwa_by_issuer": {},
-        "rwa_by_geography": {},
-        "rwa_distributed_m": 193.1,
-        "rwa_represented_m": 5250.0,
-        "rlusd_total_m": 2404.9482,
-        "rlusd_xrpl_m": 1031.1147,
-        "rlusd_eth_m": 1373.8335,
-        "rlusd_minted_m": -16.3589,
-        "amendments": [
-            {
-                "name": "LendingProtocol",
-                "xls": "XLS-66",
-                "label": "Native Lending (XLS-66)",
-                "vote_pct": 0.0,
-                "enabled": false,
-                "status": "pending",
-                "vetoed": false
-            },
-            {
-                "name": "SingleAssetVault",
-                "xls": "XLS-65",
-                "label": "Single Asset Vault (XLS-65)",
-                "vote_pct": 0.0,
-                "enabled": false,
-                "status": "pending",
-                "vetoed": false
-            },
-            {
-                "name": "PermissionedDomains",
-                "xls": "XLS-80",
-                "label": "Permissioned Domains (XLS-80)",
-                "vote_pct": 0.0,
-                "enabled": true,
-                "status": "enabled",
-                "vetoed": false
-            }
-        ],
-        "is_fallback": false,
-        "is_baseline_search": false,
-        "is_partial": false,
-        "partial_as_of": "22:52",
-        "backfilled": true
-    },
-    {
         "date": "2026-09-12",
         "last_updated": "2026-09-12 21:23:58",
         "open_coins_xrp": 99985617035.20445,
@@ -8968,16 +8900,16 @@
         "open_coins_xrp": 99985521309.04477,
         "open_seq_xrpl": 108851753,
         "total_coins_xrp": 99985520800.00558,
-        "burn_xrp": 509.039185,
+        "burn_xrp": 951.576843,
         "burn_alert": false,
         "load_usd_m": 1234.35,
-        "transactions": 0.75,
+        "transactions": 1.7447,
         "projected_tx_m": 1.7447,
         "tx_categories": {
-            "settlement": 0.2658,
+            "settlement": 0.6183,
             "identity": 0.0,
-            "defi": 0.4003,
-            "acct_mgmt": 0.0839
+            "defi": 0.9312,
+            "acct_mgmt": 0.1952
         },
         "load_categories": {
             "settlement": 437.45,
@@ -9093,8 +9025,142 @@
         ],
         "is_fallback": false,
         "is_baseline_search": false,
-        "is_partial": true,
+        "is_partial": false,
         "partial_as_of": "10:19",
+        "backfilled": true
+    },
+    {
+        "date": "2026-12-10",
+        "last_updated": "2026-12-10 00:03:37",
+        "open_coins_xrp": 99985520357.46793,
+        "open_seq_xrpl": 108873907,
+        "total_coins_xrp": 99985520357.46793,
+        "burn_xrp": null,
+        "burn_alert": false,
+        "load_usd_m": 1546.12,
+        "transactions": 0.0,
+        "projected_tx_m": 0.0,
+        "tx_categories": {},
+        "load_categories": {
+            "settlement": 969.82,
+            "identity": 0.0,
+            "defi": 460.67,
+            "acct_mgmt": 115.63
+        },
+        "tx_detail": {
+            "sample_txs": 7461,
+            "sample_ledgers": 40,
+            "sample_stride": 1,
+            "type_counts": {
+                "Payment": 4539,
+                "OfferCreate": 1941,
+                "OfferCancel": 276,
+                "AccountSet": 194,
+                "TrustSet": 188,
+                "CheckCash": 134,
+                "TicketCreate": 72,
+                "NFTokenCreateOffer": 46,
+                "OracleSet": 18,
+                "NFTokenAcceptOffer": 15,
+                "AccountDelete": 11,
+                "NFTokenCancelOffer": 10,
+                "CheckCreate": 7,
+                "AMMDeposit": 6,
+                "NFTokenMint": 2,
+                "EscrowCancel": 1,
+                "SetRegularKey": 1
+            },
+            "acct_mgmt_types": {
+                "AccountSet": 194,
+                "TrustSet": 188,
+                "TicketCreate": 72,
+                "NFTokenCreateOffer": 46,
+                "OracleSet": 18,
+                "NFTokenAcceptOffer": 15,
+                "AccountDelete": 11,
+                "NFTokenCancelOffer": 10,
+                "NFTokenMint": 2,
+                "EscrowCancel": 1,
+                "SetRegularKey": 1
+            },
+            "acct_mgmt_top_senders": [
+                {
+                    "account": "rf7AdXD8VeegdTnG1kbyFdCdTKBzfJ8bca",
+                    "count": 109,
+                    "share": 0.1953
+                },
+                {
+                    "account": "r3nVVxJfkdvjiXP1tov5pZdht96JMwGApP",
+                    "count": 89,
+                    "share": 0.1595
+                },
+                {
+                    "account": "rKQgcdjhx2wP2gnBbao5nBwU1uKw4uym47",
+                    "count": 38,
+                    "share": 0.0681
+                },
+                {
+                    "account": "rErSW3gyRyCuzbvAQkQUaCYskSYBdZ1MqM",
+                    "count": 22,
+                    "share": 0.0394
+                },
+                {
+                    "account": "raQWZPjcFb7YB2Bff2t5ymTEQLgtimz2UH",
+                    "count": 16,
+                    "share": 0.0287
+                }
+            ],
+            "acct_mgmt_unique_senders": 143,
+            "batch_wrappers": 2117,
+            "batch_unwrapped_inner": 4456,
+            "batch_no_inner": 0,
+            "batch_standalone_skip": 187,
+            "batch_inner_txs": 4643,
+            "batch_inner_share": 0.6223
+        },
+        "rwa_total_usd_m": null,
+        "rwa_by_type": {},
+        "rwa_by_issuer": {},
+        "rwa_by_geography": {},
+        "rwa_distributed_m": 780.33,
+        "rwa_represented_m": 8830.0,
+        "rlusd_total_m": 2906.4351,
+        "rlusd_xrpl_m": 752.8521,
+        "rlusd_eth_m": 2153.583,
+        "rlusd_minted_m": 28.5068,
+        "amendments": [
+            {
+                "name": "LendingProtocol",
+                "xls": "XLS-66",
+                "label": "Native Lending (XLS-66)",
+                "vote_pct": 0.0,
+                "enabled": false,
+                "status": "pending",
+                "vetoed": false
+            },
+            {
+                "name": "SingleAssetVault",
+                "xls": "XLS-65",
+                "label": "Single Asset Vault (XLS-65)",
+                "vote_pct": 0.0,
+                "enabled": false,
+                "status": "pending",
+                "vetoed": false
+            },
+            {
+                "name": "PermissionedDomains",
+                "xls": "XLS-80",
+                "label": "Permissioned Domains (XLS-80)",
+                "vote_pct": 0.0,
+                "enabled": true,
+                "status": "enabled",
+                "vetoed": false
+            }
+        ],
+        "is_fallback": false,
+        "is_baseline_search": false,
+        "is_partial": true,
+        "partial_as_of": "00:03",
         "backfilled": false
     }
 ]
