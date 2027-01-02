@@ -10535,101 +10535,103 @@
     },
     {
         "date": "2027-01-02",
-        "last_updated": "2027-01-02 11:09:35",
+        "last_updated": "2027-01-02 19:10:25",
         "open_coins_xrp": 99985499117.54523,
         "open_seq_xrpl": 109388418,
-        "total_coins_xrp": 99985497554.4708,
-        "burn_xrp": 1563.074432,
+        "total_coins_xrp": 99985496912.83765,
+        "burn_xrp": 2204.707581,
         "burn_alert": true,
-        "load_usd_m": 866.66,
-        "transactions": 1.1665,
-        "projected_tx_m": 2.5086,
+        "load_usd_m": 978.45,
+        "transactions": 2.0598,
+        "projected_tx_m": 2.5782,
         "tx_categories": {
-            "settlement": 0.4553,
+            "settlement": 1.0896,
             "identity": 0.0,
-            "defi": 0.5414,
-            "acct_mgmt": 0.1698
+            "defi": 0.6774,
+            "acct_mgmt": 0.2927
         },
         "load_categories": {
-            "settlement": 338.23,
+            "settlement": 517.61,
             "identity": 0.0,
-            "defi": 402.27,
-            "acct_mgmt": 126.16
+            "defi": 321.8,
+            "acct_mgmt": 139.04
         },
         "tx_detail": {
-            "sample_txs": 10895,
+            "sample_txs": 6826,
             "sample_ledgers": 40,
             "sample_stride": 1,
             "type_counts": {
-                "OfferCreate": 4532,
-                "Payment": 3225,
-                "CheckCash": 1020,
-                "OfferCancel": 520,
-                "AccountSet": 510,
-                "TrustSet": 434,
-                "NFTokenCreateOffer": 318,
-                "TicketCreate": 207,
-                "NFTokenCancelOffer": 100,
-                "NFTokenMint": 8,
-                "NFTokenBurn": 8,
-                "CheckCreate": 7,
-                "AMMDeposit": 5,
-                "NFTokenModify": 1
+                "Payment": 3286,
+                "OfferCreate": 2081,
+                "TrustSet": 649,
+                "CheckCash": 317,
+                "OfferCancel": 155,
+                "NFTokenCreateOffer": 147,
+                "TicketCreate": 111,
+                "AccountSet": 42,
+                "NFTokenCancelOffer": 17,
+                "CheckCreate": 8,
+                "AMMWithdraw": 4,
+                "AMMDeposit": 4,
+                "NFTokenAcceptOffer": 2,
+                "AMMCreate": 1,
+                "SetRegularKey": 1,
+                "EscrowCreate": 1
             },
             "acct_mgmt_types": {
-                "AccountSet": 510,
-                "TrustSet": 434,
-                "NFTokenCreateOffer": 318,
-                "TicketCreate": 207,
-                "NFTokenCancelOffer": 100,
-                "NFTokenMint": 8,
-                "NFTokenBurn": 8,
-                "NFTokenModify": 1
+                "TrustSet": 649,
+                "NFTokenCreateOffer": 147,
+                "TicketCreate": 111,
+                "AccountSet": 42,
+                "NFTokenCancelOffer": 17,
+                "NFTokenAcceptOffer": 2,
+                "SetRegularKey": 1,
+                "EscrowCreate": 1
             },
             "acct_mgmt_top_senders": [
                 {
                     "account": "rJF4MfEjjt8BQ8Xt5kzKBTVofPCKG1yqJ8",
-                    "count": 250,
-                    "share": 0.1576
+                    "count": 472,
+                    "share": 0.4866
                 },
                 {
-                    "account": "rNFTGYEUBhvwUfZcjSGSXRvQxypthXnHDw",
-                    "count": 237,
-                    "share": 0.1494
+                    "account": "r3ncjoMwfo3anRsnqDjnaMC456ZdW1miq9",
+                    "count": 71,
+                    "share": 0.0732
                 },
                 {
-                    "account": "rK5ZyqfchZ55td9LbD6zP8W8ZVB2YqxRWA",
-                    "count": 128,
-                    "share": 0.0807
+                    "account": "rfuqZBLMEzwbzaAuLDHAYi7sHAbLnsmBaK",
+                    "count": 62,
+                    "share": 0.0639
                 },
                 {
-                    "account": "rGREEdeWoW3PbiHRk2NZVWdWxkkkhddVEm",
-                    "count": 98,
-                    "share": 0.0618
+                    "account": "rf7AdXD8VeegdTnG1kbyFdCdTKBzfJ8bca",
+                    "count": 52,
+                    "share": 0.0536
                 },
                 {
-                    "account": "r9qmGgTxGdAuj4WH62zZ3kn6i2mXuzAP7j",
-                    "count": 60,
-                    "share": 0.0378
+                    "account": "rDARKecCvfPBxcZBbD4osDf2cgTuDwsMFc",
+                    "count": 21,
+                    "share": 0.0216
                 }
             ],
-            "acct_mgmt_unique_senders": 421,
-            "batch_wrappers": 3402,
-            "batch_unwrapped_inner": 8377,
+            "acct_mgmt_unique_senders": 171,
+            "batch_wrappers": 1958,
+            "batch_unwrapped_inner": 4896,
             "batch_no_inner": 0,
-            "batch_standalone_skip": 242,
-            "batch_inner_txs": 8619,
-            "batch_inner_share": 0.7911
+            "batch_standalone_skip": 186,
+            "batch_inner_txs": 5082,
+            "batch_inner_share": 0.7445
         },
         "rwa_total_usd_m": null,
         "rwa_by_type": {},
         "rwa_by_issuer": {},
         "rwa_by_geography": {},
-        "rwa_distributed_m": 576.0,
-        "rwa_represented_m": 6360.0,
+        "rwa_distributed_m": 572.9,
+        "rwa_represented_m": 6410.0,
         "rlusd_total_m": 3002.9887,
-        "rlusd_xrpl_m": 572.8744,
-        "rlusd_eth_m": 2430.1143,
+        "rlusd_xrpl_m": 582.6765,
+        "rlusd_eth_m": 2420.3122,
         "rlusd_minted_m": -10.0,
         "amendments": [
             {
@@ -10663,7 +10665,7 @@
         "is_fallback": false,
         "is_baseline_search": false,
         "is_partial": true,
-        "partial_as_of": "11:09",
+        "partial_as_of": "19:10",
         "backfilled": false
     }
 ]
